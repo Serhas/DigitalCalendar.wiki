@@ -1,0 +1,2 @@
+Welcome to the DigitalCalendar wiki!
+Projemiz python diliyle yazılmış olup Kullanımı gayet kolay bir uygulamadır. Uygulamamızda hatırlatıcı oluşturma etkinlik ekleme , etkinlik güncelleme , etkinlik silme , login, register , calendar ekranları vardır. Uygulamamız hala geliştirilmekte olup şuanda tek bir problemle foruma yüklenmiştir. O da asla hareket etmeyen takvim üzerinde ki butonlar. Hala tıklayıp tarihin ne olduğunu görebilirsiniz. İyi eğlenceler!!
